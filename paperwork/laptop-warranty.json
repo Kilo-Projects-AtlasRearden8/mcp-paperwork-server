@@ -1,0 +1,18 @@
+{
+  "documentType": "warranty",
+  "title": "Sample Laptop",
+  "note": "This is a SAMPLE file with fictitious data. Replace it with your own paperwork.",
+  "item": "Sample Laptop",
+  "brand": "SampleBook",
+  "model": "Pro X13",
+  "serialNumber": "SAMPLE-SN-000000",
+  "purchaseDate": "2026-03-14",
+  "purchaseStore": "Sample Electronics",
+  "warrantyStart": "2026-03-14",
+  "warrantyEnd": "2029-03-14",
+  "coverage": ["hardware defects", "screen damage"],
+  "supportPhone": "1-800-555-0199",
+  "supportEmail": "support@samplebook.example",
+  "receiptKept": true,
+  "receiptFile": "receipt-laptop-sample.pdf"
+}

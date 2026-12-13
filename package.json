@@ -1,0 +1,18 @@
+{
+  "name": "mcp-paperwork-server",
+  "version": "1.0.0",
+  "description": "Local-first MCP server exposing personal paperwork (Markdown and JSON files) as context for AI assistants. No API keys, no uploads, works offline.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "type": "module",
+  "bin": {
+    "mcp-paperwork-server": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
